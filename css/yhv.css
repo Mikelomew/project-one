@@ -1,0 +1,45 @@
+*{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+#g{
+    font-size: 20px;
+}
+#l a{
+    text-decoration: none;
+    color: white;
+}
+#l a:hover{
+    color: red;
+}
+#f {
+    text-decoration: none;
+    color: rgb(138, 135, 135);
+    outline: white;
+}
+#f:hover{
+    color: white;
+}
+
+#r{
+    width: 200px;
+}
+#k{
+    width: 170px;
+}
+#link{
+    text-decoration: none;
+    color: black;
+}
+#link:hover{
+    color: red;
+}
+#icon{
+    
+    color: black;
+    text-decoration: none;
+}
+#icon:hover{
+    color: red;
+}
